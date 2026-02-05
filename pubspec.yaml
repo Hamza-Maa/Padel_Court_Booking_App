@@ -1,0 +1,42 @@
+name: rallyup
+description: "Serve, smash, and book your next game with ease! This elegant mobile app helps padel enthusiasts find courts, manage bookings, and pay seamlessly, all while keeping your data perfectly organized with Clean Architecture."
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  uuid: ^4.0.0
+  carousel_slider: ^5.0.0
+  provider: ^6.0.0
+  shimmer: ^3.0.0
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  shared_preferences: any
+  intl: any
+  table_calendar: ^3.0.0
+  supabase_flutter: '>=1.10.0'
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/rally_up_icon.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#FFA726"
+  adaptive_icon_foreground: assets/images/rally_up_icon.png
