@@ -194,4 +194,3 @@ lib/
 
 ## 👨‍💻 Author
 Developed with ❤️ using **Flutter** & **Supabase**
-```
